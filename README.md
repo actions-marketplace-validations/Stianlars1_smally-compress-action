@@ -59,9 +59,11 @@ jobs:
 
 ## Inputs
 
+Active `tnf_live_` and `tnf_test_` keys still work. Keep the existing value of your GitHub Actions secret until the key expires or you revoke it.
+
 | Input | Default | Description |
 | --- | --- | --- |
-| `api_key` | - (required) | Smally API key (`tnf_live_*` / `tnf_test_*`). Use a secret. |
+| `api_key` | - (required) | Smally API key (current and legacy formats). Use a secret. |
 | `patterns` | `**/*.{png,jpg,jpeg,webp,avif}` | Glob pattern(s), newline- or comma-separated. Brace groups are supported. |
 | `mode` | `check` | `check` reports what would change; `write` rewrites files that get smaller. |
 | `quality_mode` | API default (`balanced`) | `balanced`, `best_quality`, or `lossless` (lossless is rejected for JPEG). |
